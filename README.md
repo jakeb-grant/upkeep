@@ -1,5 +1,10 @@
 # upkeep
 
+> **No longer maintained.** This is the final release and the repository is archived.
+> Forks are welcome.
+>
+> I now do this in [Strand](https://strand.jacobgrant.dev): [upkeep.strand](https://github.com/jakeb-grant/dotfiles/blob/main/dot_config/strand/upkeep.strand). It is a personal config to copy from, not a packaged replacement.
+
 A terminal user interface (TUI) for managing Arch Linux system updates, installed packages, orphans, and rebuild issues.
 
 [![AUR](https://img.shields.io/aur/version/upkeep-git?label=AUR&logo=archlinux)](https://aur.archlinux.org/packages/upkeep-git)
